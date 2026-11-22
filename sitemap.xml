@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nkvl.xyz/posts/</loc>
-    <lastmod>2026-11-08T23:49:00+01:00</lastmod>
+    <lastmod>2026-11-22T17:20:00+01:00</lastmod>
   </url><url>
     <loc>https://nkvl.xyz/now/</loc>
     <lastmod>2022-11-09T00:00:00+00:00</lastmod>
@@ -11,13 +11,28 @@
     <loc>https://nkvl.xyz/about/</loc>
     <lastmod>2022-11-07T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://nkvl.xyz/tags/gamejam/</loc>
+    <lastmod>2026-11-22T17:20:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nkvl.xyz/tags/mothership/</loc>
+    <lastmod>2026-11-22T17:20:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nkvl.xyz/tags/</loc>
+    <lastmod>2026-11-22T17:20:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nkvl.xyz/posts/2026/triptech-2-jam-report/</loc>
+    <lastmod>2026-11-22T17:20:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nkvl.xyz/tags/ttrpg/</loc>
+    <lastmod>2026-11-22T17:20:00+01:00</lastmod>
+  </url><url>
     <loc>https://nkvl.xyz/tags/mentions/</loc>
     <lastmod>2026-11-08T23:49:00+01:00</lastmod>
   </url><url>
     <loc>https://nkvl.xyz/posts/2026/mentions-typst/</loc>
     <lastmod>2026-11-08T23:49:00+01:00</lastmod>
   </url><url>
-    <loc>https://nkvl.xyz/tags/</loc>
+    <loc>https://nkvl.xyz/tags/typst/</loc>
     <lastmod>2026-11-08T23:49:00+01:00</lastmod>
   </url><url>
     <loc>https://nkvl.xyz/posts/2024/mentions-poor-things/</loc>

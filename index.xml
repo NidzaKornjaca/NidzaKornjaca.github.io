@@ -15,6 +15,110 @@
    
    
      <item>
+       <title>Triptech 2 Jam Report</title>
+       <link>https://nkvl.xyz/posts/2026/triptech-2-jam-report/</link>
+       <pubDate>Sun, 22 Nov 2026 17:20:00 +0100</pubDate>
+       <author>/home/nikola/repos/nkvl-xyz/content/posts/2026-11-22-draft-triptech-2-report.md (Nikola Vlahovic)</author>
+       <guid>https://nkvl.xyz/posts/2026/triptech-2-jam-report/</guid>
+       <description>&lt;p&gt;I had the pleasure of participating
+in &lt;a href=&#34;https://itch.io/jam/triptech2&#34;&gt;TripTech&lt;sup&gt;2&lt;/sup&gt;&lt;/a&gt; last year, a
+Mothership RPG adventure jam organized by
+&lt;a href=&#34;https://lordgt.itch.io/&#34;&gt;LionHeart Games&lt;/a&gt;.
+The theme of the jam was &lt;em&gt;Impossibly Perfect&lt;/em&gt;, and
+the objective was to design a printable tri-fold&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; module,
+with an optional connection to Prospero&amp;rsquo;s Dream&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;The overall experience of creating something tangible,
+receiving and giving feedback was very rewarding.
+The community is full of generous, inspiring and creative people,
+who made a bunch of cool modules and provided a supportive environment for
+participants of all levels.
+I managed to learn a bit about design, work on my creative writing,
+pick up a new tool, and yet again be humbled by a strict deadline.&lt;/p&gt;
+&lt;h1 id=&#34;working-on-the-module&#34;&gt;Working on the module&lt;/h1&gt;
+&lt;p&gt;You can download my module for free here:
+&lt;a href=&#34;https://collapsologist.itch.io/the-seven-sigma-hotel&#34;&gt;The Seven Sigma Hotel&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I don&amp;rsquo;t remember the last time I designed for print.
+This being my first encounter with terms like tri-fold,
+I had to set a few constraints:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Grayscale.&lt;/li&gt;
+&lt;li&gt;Text-first.&lt;/li&gt;
+&lt;li&gt;No complex graphical elements.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This limited how creative I can get with the visuals, but made
+it simpler to provide something usable at the table.
+Early in the process I decided to use Typst&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; for the typesetting,
+sacrificing layout control for a more familiar code and terminal oriented
+workflow.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Impossibly perfect&lt;/em&gt; made me think of the uncanny valley,
+Things too good to be true. Rogue androids impersonating humans.
+Sleazy snake oil salespeople with hidden agendas. Miracle cures.
+Dark secrets hidden behind a pristine facade.
+Inspired by articles about GM prep and prep-oriented gameplay,
+I wanted to create something &lt;strong&gt;D E N S E&lt;/strong&gt;. Something giving players many things
+to poke, interrogate or hack. Something with a fractal quality, allowing
+players to keep asking questions without tripping up the Warden.
+Something that&amp;rsquo;s very complicated and does not fit on one sheet of paper.
+A detailed and lively dark future neighborhood.&lt;/p&gt;
+&lt;p&gt;I let myself get carried away sketching out multiple locations, story lines
+and new game mechanics. In a moment of clarity, I put some of the content together
+on a test layout, which forced me to face my folly.
+On the cutting board I pivoted from a neighborhood,
+to a single spot: The Seven Sigma Hotel.&lt;/p&gt;
+&lt;p&gt;The hotel was supposed to act as a base for a few of the NPCs,
+while having it&amp;rsquo;s own secrets. This concept carries over
+to the finished module, such that the NPCs offer various story hooks
+inviting the players to interact with the hotel or other guests.
+Fleshing out the place I had this mental image of a brutalist,
+sterile, catalog-like space. You know when they
+say a place is lived in? The opposite of that.
+Minimal, clean, inoffensive rooms and hallways. Stylish,
+with only the faintest whiff of personality. But why is it like that?
+Everything is managed by a creepy and overbearing AI
+through drones. We have our pristine facade. We just need a mystery&amp;hellip;&lt;/p&gt;
+&lt;p&gt;The remainder of the work was focused on detailing locations of interest,
+the hotel&amp;rsquo;s systems, and polishing the final layout and text. I relied
+on a show and don&amp;rsquo;t tell approach to convey aesthetics and
+personality. I added quotes from characters, phrased the introduction
+of the module as an in-world advertisement for the hotel, tried to convey
+how spaces look and feel by placing particular items. I think it makes it more evocative
+when reading, but I&amp;rsquo;m not sure if it makes it easier to play.
+I received some great pieces of feedback in the review phase which
+helped me iron these things out later on for the final post-jam release.&lt;/p&gt;
+&lt;h1 id=&#34;lessons&#34;&gt;Lessons&lt;/h1&gt;
+&lt;p&gt;Having a good understanding of how much content fits on a pamphlet,
+and thinking about how much you need to represent the idea,
+makes it easier to gauge and adjust scope. I started
+with the neighborhood thinking it would be a less obvious
+take on the theme, and that it would allow me to put in many different
+ideas into the project, creating a lot of value for the Wardens using it.
+I was not too worried about the capacity of the format - resulting in a
+pivot and hours of work being thrown away. It&amp;rsquo;s hard to say whether I&amp;rsquo;d come up with something
+better with a different approach, but there&amp;rsquo;s no denying that achieving the level
+of detail and scope I wanted was not something I could do on a tri-fold.&lt;/p&gt;
+&lt;p&gt;Even with reduced scope I feel the module tries to do too many things at once.
+Removing more of the rooms or plots
+would have helped in making this a more pick-up-and-play module.&lt;/p&gt;
+&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
+&lt;hr&gt;
+&lt;ol&gt;
+&lt;li id=&#34;fn:1&#34;&gt;
+&lt;p&gt;A Tri-fold pamphlet is a sheet of paper folded in thirds.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&#34;fn:2&#34;&gt;
+&lt;p&gt;Prospero&amp;rsquo;s Dream is a cyberpunk space station
+described in &lt;em&gt;A Pound of Flesh&lt;/em&gt;, an official Mothership
+module.&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&#34;fn:3&#34;&gt;
+&lt;p&gt;I recommend it in &lt;a href=&#34;https://nkvl.xyz/posts/2026/mentions-typst/&#34;&gt;Mentions: Typst&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+</description>
+     </item>
+   
+     <item>
        <title>Mentions: Typst</title>
        <link>https://nkvl.xyz/posts/2026/mentions-typst/</link>
        <pubDate>Sun, 08 Nov 2026 23:49:00 +0100</pubDate>
@@ -27,7 +131,6 @@ of an easy to use and powerful typesetting system. Like
 &lt;p&gt;I needed to create some stylish, legible, print-friendly PDFs
 for a TTRPG jam&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;, but I did not have the time
 to get good at using graphics design tools.
-Being a software engineer,
 I decided to spend time learning a new markup language instead.
 Fortunately, the documentation was easy to digest, the
 language more familiar looking than LaTeX&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, and
