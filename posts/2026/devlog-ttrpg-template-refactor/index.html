@@ -1,0 +1,228 @@
+<!doctype html>
+
+<html lang="en-us">
+
+<head>
+  <title>nkvl</title>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="The blog of Nikola Vlahovic - software engineer." />
+<meta name="author" content="Nikola Vlahovic" /><meta name="generator" content="Hugo 0.169.0">
+    
+
+  <link rel="stylesheet" href="https://nkvl.xyz/fontawesome/css/all.min.css" />
+
+  
+  
+  
+  <link rel="stylesheet" type="text/css" href="https://nkvl.xyz/css/styles.css" /></head>
+
+<body>
+  <div id="container">
+    <header>
+    
+<nav>
+    <a href="https://nkvl.xyz/"><span class="site-logo">nkvl</span>
+    </a>
+    <ul>
+        
+        <li>
+            <a class="active" href="https://nkvl.xyz/posts/">
+                <i class="fa-li fa  fa-lg"></i><span>Posts</span>
+            </a>
+        </li>
+        
+        <li>
+            <a class="" href="https://nkvl.xyz/now/">
+                <i class="fa-li fa  fa-lg"></i><span>Now</span>
+            </a>
+        </li>
+        
+        <li>
+            <a class="" href="https://nkvl.xyz/about/">
+                <i class="fa-li fa  fa-lg"></i><span>About</span>
+            </a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </header>
+
+    <main>
+
+
+
+
+<article>
+
+    <div class="article-header">
+      <h1 class="title">Devlog: TTRPG template refactor</h1>
+
+      
+        <aside class="meta-aside">
+  <time class="post-date" datetime="2026-11-28T03:51:53&#43;01:00">28 Nov 2026</time>
+  
+  |
+    
+        <a href="https://nkvl.xyz/tags/devlog">#devlog</a>
+    
+        <a href="https://nkvl.xyz/tags/typst">#typst</a>
+    
+        <a href="https://nkvl.xyz/tags/ttrpg">#ttrpg</a>
+    
+  
+</aside>
+
+      
+      
+
+    </div>
+
+    <p>I spent the last weekend with a cold. Lying in bed I began writing a new Mothership adventure,
+and thought that I should make <a href="https://github.com/Collapsologist/typst-ttrpg-templates">typst-ttrpg-templates</a>
+more convenient to reuse accross this and other drafts<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
+<h1 id="outcome">Outcome</h1>
+<ul>
+<li>Reorganized the files.</li>
+<li>Added <code>trifold</code> function able to layout inline content into 6 folds.
+The approach uses pagebreaks, inspired by <a href="https://github.com/tomeichlersmith/zen-zine/">tomeichlersmith/zen-zine</a>.</li>
+</ul>
+<h2 id="examples">Examples</h2>
+<p>The following are minimal templates using the old and new method.</p>
+<h3 id="old">Old</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typ" data-lang="typ"><span style="display:flex;"><span><span style="color:#66d9ef">#set</span> <span style="color:#a6e22e">page</span>(
+</span></span><span style="display:flex;"><span>  paper: <span style="color:#e6db74">&#34;a4&#34;</span>,
+</span></span><span style="display:flex;"><span>  flipped: <span style="color:#66d9ef">true</span>,
+</span></span><span style="display:flex;"><span>  margin: (x: <span style="color:#ae81ff">2</span><span style="color:#66d9ef">%</span>, y: <span style="color:#ae81ff">4</span><span style="color:#66d9ef">%</span>),
+</span></span><span style="display:flex;"><span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#let</span> page1 <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  Page 1
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#let</span> page2 <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  Page 2
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#let</span> page3 <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  Page 3
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#let</span> page4 <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  Page 4
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#let</span> page5 <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  Page 5
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#let</span> page6 <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  Page 6
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// Layout Setup</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#grid</span>(
+</span></span><span style="display:flex;"><span>  columns: (<span style="color:#ae81ff">1</span><span style="color:#66d9ef">fr</span>, <span style="color:#ae81ff">1</span><span style="color:#66d9ef">fr</span>, <span style="color:#ae81ff">1</span><span style="color:#66d9ef">fr</span>),
+</span></span><span style="display:flex;"><span>  rows: (<span style="color:#ae81ff">100</span><span style="color:#66d9ef">%</span>),
+</span></span><span style="display:flex;"><span>  gutter: <span style="color:#ae81ff">4</span><span style="color:#66d9ef">%</span>,
+</span></span><span style="display:flex;"><span>)[#page2][#page6][#page1]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#pagebreak</span>()
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#grid</span>(
+</span></span><span style="display:flex;"><span>  columns: (<span style="color:#ae81ff">1</span><span style="color:#66d9ef">fr</span>, <span style="color:#ae81ff">1</span><span style="color:#66d9ef">fr</span>, <span style="color:#ae81ff">1</span><span style="color:#66d9ef">fr</span>),
+</span></span><span style="display:flex;"><span>  rows: (<span style="color:#ae81ff">100</span><span style="color:#66d9ef">%</span>),
+</span></span><span style="display:flex;"><span>  gutter: <span style="color:#ae81ff">4</span><span style="color:#66d9ef">%</span>,
+</span></span><span style="display:flex;"><span>)[#page3][#page4][#page5]
+</span></span></code></pre></div><h3 id="new">New</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typ" data-lang="typ"><span style="display:flex;"><span><span style="color:#f92672">#import</span> <span style="color:#e6db74">&#34;/modules/trifold.typ&#34;</span>: trifold
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#set</span> <span style="color:#a6e22e">page</span>(
+</span></span><span style="display:flex;"><span>  paper: <span style="color:#e6db74">&#34;a4&#34;</span>,
+</span></span><span style="display:flex;"><span>  flipped: <span style="color:#66d9ef">true</span>,
+</span></span><span style="display:flex;"><span>  margin: (x: <span style="color:#ae81ff">2</span><span style="color:#66d9ef">%</span>, y: <span style="color:#ae81ff">4</span><span style="color:#66d9ef">%</span>),
+</span></span><span style="display:flex;"><span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">#show</span>: rest <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">trifold</span>(rest)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// Content</span>
+</span></span><span style="display:flex;"><span>Page 1
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#pagebreak</span>()
+</span></span><span style="display:flex;"><span>Page 2
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#pagebreak</span>()
+</span></span><span style="display:flex;"><span>Page 3
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#pagebreak</span>()
+</span></span><span style="display:flex;"><span>Page 4
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#pagebreak</span>()
+</span></span><span style="display:flex;"><span>Page 5
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">#pagebreak</span>()
+</span></span><span style="display:flex;"><span>Page 6
+</span></span></code></pre></div><h1 id="inspiration">Inspiration</h1>
+<p><a href="https://github.com/typst/typst/issues/187">Issue 187 on the Typst repo</a>
+suggests there&rsquo;s no easy Typst-only way<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>, but
+<a href="https://github.com/tomeichlersmith/zen-zine/">tomeichlersmith/zen-zine</a>
+implements something similar for other formats.
+Their comment on the issue was key in pointing me in the right direction,
+and from their implementation I learned:</p>
+<ol>
+<li>Typst has assertions. E.g. <code>assert.eq(...)</code>.</li>
+<li>You can write tests for Typst using <a href="https://github.com/typst-community/tytanic">tytanic</a>.</li>
+<li>Accessing the children of content can be done with <code>content.at(&quot;children&quot;)</code>.
+I wonder how different kinds of content end up being represented&hellip;</li>
+</ol>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Which I certainly did not abandon.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>The issue has links to <code>pdfcpu</code> and <code>pdfjam</code>
+which can re-arrange an existing <code>pdf</code>
+in various ways, including into multi-page spreads.
+I&rsquo;ll move my approach in that direction eventually.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+
+</article>
+
+
+<section class="post-nav">
+    <ul>
+        
+        <li>
+            <a href="https://nkvl.xyz/posts/2026/triptech-2-jam-report/"><i class="fa fa-chevron-circle-left"></i> Triptech 2 Jam Report</a>
+        </li>
+        
+        
+    </ul>
+</section>
+
+
+
+
+
+
+</main>
+    <footer class=footer>
+        <h5>
+            Copyright © 2020-2026  Nikola Vlahovic |
+            Powered by <a href="https://gohugo.io" title="Hugo">Hugo</a> |
+            <a href="https://nkvl.xyz/index.xml">Subscribe </a> |
+        
+            <a class="" href="https://nkvl.xyz/privacy/">
+                Privacy Policy
+            </a>
+        
+        </h5>
+    </footer>
+</div>
+<script src="https://nkvl.xyz/js/scripts.js"></script>
+</body>
+
+</html>
+
